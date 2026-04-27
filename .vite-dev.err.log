@@ -1,0 +1,956 @@
+[2m15:54:32[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?diag=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:54:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211672968&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:54:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211673110&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:54:34[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211674159&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:54:34[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211674188&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:54:35[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211675746&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:54:37[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211677189&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:55:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211705198&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:55:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211706196&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:55:32[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211732973&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:55:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211733187&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:55:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211733625&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:55:34[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211734191&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:56:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211765252&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:56:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211766188&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:56:22[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?diag=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:56:29[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?diag=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:56:29[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211789321&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:56:29[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211789965&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:56:31[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211791871&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:56:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211793194&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:56:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211792973&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:56:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211793593&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:57:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211825195&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:57:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211826195&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:57:30[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211850193&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:57:31[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211851193&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:57:32[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211852970&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:57:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211853595&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:58:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211885265&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:58:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211886194&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:58:30[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211910189&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:58:31[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211911196&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:58:32[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211912973&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:58:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211913437&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:58:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211913610&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:58:34[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211914189&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:59:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211945190&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:59:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211946194&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:59:30[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211970192&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:59:31[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211971191&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:59:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211972973&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m15:59:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777211973635&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:00:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212005194&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:00:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212006194&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:00:30[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212030189&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:00:31[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212031187&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:00:32[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212032970&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:00:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212033629&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:01:30[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212090187&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:01:31[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212091190&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:01:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212092970&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:01:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212093600&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:02:30[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212150192&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:02:31[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212151197&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:02:32[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212152975&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:02:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212153662&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:03:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212212977&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:03:34[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212214077&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:04:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212245198&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:04:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212246195&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:04:09[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212249126&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:04:09[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212249948&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:04:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212272977&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:04:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212273672&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:05:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212305193&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:05:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212306195&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:05:32[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212332979&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:05:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212333621&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:06:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212365197&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:06:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212366192&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:06:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212392973&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:06:34[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212394087&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:07:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212425206&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:07:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212426189&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:07:32[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212452974&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:07:34[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212454297&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:08:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212485206&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:08:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212486188&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:08:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212512970&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:08:34[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212514007&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:09:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212545198&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:09:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212546196&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:09:09[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212549122&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:09:10[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212550050&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:09:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212572976&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:09:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212573614&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:10:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212605194&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:10:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212606193&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:10:32[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212632969&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:10:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212633721&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:10:35[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212635622&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:10:37[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212637189&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:10:56[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212656968&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:10:58[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212658189&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:11:27[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:11:27[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:11:28[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212688388&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:11:29[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212689067&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:11:29[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212689325&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:11:29[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212689967&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:12:03[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212723269&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:12:03[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212723911&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:12:12[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:12:12[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:12:26[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:12:29[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212749325&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:12:29[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212749981&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:12:32[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212752971&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:12:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212753683&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:12:34[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:12:34[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:12:36[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:13:03[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:13:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:13:07[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:13:11[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:13:12[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:13:14[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:13:26[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:13:27[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212807759&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:13:29[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212809324&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:13:30[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212810020&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:13:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212813076&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:13:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212813810&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:14:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212873004&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:14:36[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212876271&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:15:18[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212918482&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:15:19[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212919182&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:15:26[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:16:26[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:16:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212992971&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:16:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777212993704&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:17:26[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:17:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213052976&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:17:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213053800&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:18:18[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:18:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213112995&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:18:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213113843&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:19:16[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213156330&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:19:16[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213156982&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:19:26[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:19:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213173010&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:19:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213173659&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:20:26[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:20:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213233003&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:20:34[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213234044&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:21:26[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:21:32[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213292976&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:21:33[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213293805&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:22:21[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:22:22[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213342060&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:22:22[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213342716&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:22:40[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?diag=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:22:40[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213360490&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:22:41[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213361157&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:29:18[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?diag=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:29:18[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213758133&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:29:19[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213759025&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:29:44[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/cognito/sync-profile[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:29:45[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213785913&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:29:46[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/cognito/sync-profile[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:29:46[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213786574&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:29:48[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/cognito/sync-profile[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:29:51[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:29:52[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:29:53[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/cognito/sync-profile[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:30:15[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:30:16[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:30:18[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213818141&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:30:18[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213818779&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:30:18[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:30:28[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:30:29[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:30:31[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:30:45[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:30:45[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/marketplace-visibility/rank-candidates[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:30:45[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213845662&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:30:46[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213846323&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:31:09[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:31:10[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:31:12[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:31:15[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:31:16[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:31:18[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213878142&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:31:18[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:31:18[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213878773&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:32:18[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213938188&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:32:19[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213939193&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:33:18[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777213998189&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:33:23[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214003200&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:34:18[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214058190&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:35:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214105192&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:36:20[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214180193&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:36:21[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214181195&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:38:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214285210&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:38:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214286196&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:39:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214345190&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:39:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214346192&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:40:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214405191&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:40:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214406193&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:40:22[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?diag=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:40:23[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214423848&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:40:24[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214424146&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:41:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214465252&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:41:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214466189&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:41:24[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214483857&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:41:24[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214484471&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:42:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214525202&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:42:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214526193&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:42:23[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214543844&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:42:24[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214544145&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:43:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214585195&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:43:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214586187&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:43:23[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214602708&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:43:23[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214602811&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:43:23[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214603650&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:43:27[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214604195&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:43:47[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214627473&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:43:47[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214627310&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:43:47[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214627992&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:43:48[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214628195&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:44:05[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214645214&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:44:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214646192&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:44:22[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214662346&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:44:23[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214663546&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:44:31[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214671265&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:44:32[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214672191&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:44:45[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/orders/health[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:44:49[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214689010&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:44:50[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214690190&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:45:08[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214708405&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:45:09[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214709244&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:45:47[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?diag=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:45:48[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214747983&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:45:48[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214748261&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:45:48[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214748611&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m16:45:49[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777214749238&a=2[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2m13:59:24[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /healthz.json?t=1777291164470&a=1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)

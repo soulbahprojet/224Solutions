@@ -1,0 +1,166 @@
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ 
+[?2004l[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo "[1] Informations générales"
+[?2004l[1] Informations générales
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo "--------------------------------------------------"
+[?2004l--------------------------------------------------
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo "Dossier courant : $ROOT_DIR"
+[?2004lDossier courant : /d/224Solutions/vista-flows
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo "Date : $(date)"
+[?2004lDate : ven. 10 avr. 2026 19:10:31
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo "OS : $(uname -a)"
+[?2004lOS : MINGW64_NT-10.0-18362 DESKTOP-K7KCS5O 3.6.6-1cdd4371.x86_64 2026-01-15 22:20 UTC x86_64 Msys
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo
+[?2004l
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ 
+[?2004l[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ if command -v node >/dev/null 2>&1; then
+[?2004l[?2004h>   echo "Node version : $(node -v)"
+[?2004l[?2004h> else
+[?2004l[?2004h>   echo "Node non installé"
+[?2004l[?2004h> fi
+[?2004lstdout is not a tty
+Node version : 
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ 
+[?2004l[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ if command -v npm >/dev/null 2>&1; then
+[?2004l[?2004h>   echo "NPM version : $(npm -v)"
+[?2004l[?2004h> else
+[?2004l[?2004h>   echo "NPM non installé"
+[?2004l[?2004h> fi
+[?2004lNPM version : 11.11.0
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ 
+[?2004l[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ if command -v git >/dev/null 2>&1; then
+[?2004l[?2004h>   echo "Git version : $(git --version)"
+[?2004l[?2004h> else
+[?2004l[?2004h>   echo "Git non installé"
+[?2004l[?2004h> fi
+[?2004lGit version : git version 2.53.0.windows.1
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo
+[?2004l
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ 
+[?2004l[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo "[2] Vérification des fichiers critiques"
+[?2004l[2] Vérification des fichiers critiques
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo "--------------------------------------------------"
+[?2004l--------------------------------------------------
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ CRITICAL_FILES=(
+[?2004l[?2004h>   "package.json"
+[?2004l[?2004h>   "vite.config.ts"
+[?2004l[?2004h>   "vite.config.js"
+[?2004l[?2004h>   "vercel.json"
+[?2004l[?2004h>   "index.html"
+[?2004l[?2004h>   "src/main.tsx"
+[?2004l[?2004h>   "src/main.jsx"
+[?2004l[?2004h>   "src/App.tsx"
+[?2004l[?2004h>   "src/App.jsx"
+[?2004l[?2004h>   "public/sw.js"
+[?2004l[?2004h> )
+[?2004l[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ 
+[?2004l[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ for f in "${CRITICAL_FILES[@]}"; do
+[?2004l[?2004h>   if [ -f "$f" ]; then
+[?2004l[?2004h>     echo "[OK] $f"
+[?2004l[?2004h>   else
+[?2004l[?2004h>     echo "[MANQUANT] $f"
+[?2004l[?2004h>   fi
+[?2004l[?2004h> done
+[?2004l[OK] package.json
+[OK] vite.config.ts
+[MANQUANT] vite.config.js
+[MANQUANT] vercel.json
+[OK] index.html
+[OK] src/main.tsx
+[MANQUANT] src/main.jsx
+[OK] src/App.tsx
+[MANQUANT] src/App.jsx
+[MANQUANT] public/sw.js
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo
+[?2004l
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ 
+[?2004l[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo "[3] Package.json - scripts"
+[?2004l[3] Package.json - scripts
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo "--------------------------------------------------"
+[?2004l--------------------------------------------------
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ if [ -f package.json ]; then
+[?2004l[?2004h>   node -e '
+[?2004l[?2004h>     const fs = require("fs");
+[?2004l[?2004h>     const p = JSON.parse(fs.readFileSync("package.json", "utf8"));
+[?2004l[?2004h>     console.log("name:", p.name || "(vide)");
+[?2004l[?2004h>     console.log("type:", p.type || "(non défini)");
+[?2004l[?2004h>     console.log("scripts:", p.scripts || {});
+[?2004l[?2004h>     console.log("dependencies keys:", Object.keys(p.dependencies || {}).sort().join(", "));
+[?2004l[?2004h>     console.log("devDependencies keys:", Object.keys(p.devDependencies || {}).sort().join(", "));
+[?2004l[?2004h>   ' || true
+[?2004l[?2004h> else
+[?2004l[?2004h>   echo "package.json introuvable"
+[?2004l[?2004h> fi
+[?2004lstdout is not a tty
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo
+[?2004l
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ 
+[?2004l[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo "[4] Recherche des variables d'environnement utilisées dans src/"
+[?2004l[4] Recherche des variables d'environnement utilisées dans src/
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo "--------------------------------------------------"
+[?2004l--------------------------------------------------
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ if [ -d src ]; then
+[?2004l[?2004h>   grep -RhoE 'import\.meta\.env\.[A-Z0-9_]+' src 2>/dev/null | sort -u || true
+[?2004l[?2004h> else
+[?2004l[?2004h>   echo "Dossier src/ introuvable"
+[?2004l[?2004h> fi
+[?2004l

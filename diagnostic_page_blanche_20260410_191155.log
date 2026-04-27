@@ -1,0 +1,50 @@
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ 
+[?2004l[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo "[1] Informations générales"
+[?2004l[1] Informations générales
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo "--------------------------------------------------"
+[?2004l--------------------------------------------------
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo "Dossier courant : $ROOT_DIR"
+[?2004lDossier courant : /d/224Solutions/vista-flows
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo "Date : $(date)"
+[?2004lDate : ven. 10 avr. 2026 19:11:57
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo "OS : $(uname -a)"
+[?2004lOS : MINGW64_NT-10.0-18362 DESKTOP-K7KCS5O 3.6.6-1cdd4371.x86_64 2026-01-15 22:20 UTC x86_64 Msys
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ echo
+[?2004l
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ 
+[?2004l[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ if command -v node >/dev/null 2>&1; then
+[?2004l[?2004h>   echo "Node version : $(node -v)"
+[?2004l[?2004h> else
+[?2004l[?2004h>   echo "Node non installé"
+[?2004l[?2004h> fi
+[?2004lstdout is not a tty
+Node version : 
+[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ 
+[?2004l[?2004h]0;MINGW64:/d/224Solutions/vista-flows
+[32mSOUL - BAH@DESKTOP-K7KCS5O [35mMINGW64 [33m/d/224Solutions/vista-flows[36m (main)[0m
+$ if command -v npm >/dev/null 2>&1; then
+[?2004l[?2004h>   echo "NPM version : $(npm -v)"
+[?2004l[?2004h> else
+[?2004l[?2004h>   echo "NPM non installé"
+[?2004l[?2004h> fi
+[?2004lNPM version : 11.11.0
